@@ -31,3 +31,6 @@ All examples reference `datasets/superstore_extended.md` — a description of th
 
 ---
 *Portfolio built for data analysts and BI developers levelling up in Tableau.*
+
+---
+Connect with me >> https://www.linkedin.com/in/sandyreddybi/
